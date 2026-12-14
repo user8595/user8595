@@ -1,6 +1,6 @@
 <img src="./clouds-crop.png" alt="clouds">
 <!-- want to keep it simple for now -->
-<!--<a href="https://en.m.wikipedia.org/wiki/Adobe_Illustrator"><img src="https://img.shields.io/badge/Adobe_Illustrator-%23fab387?style=for-the-badge&logoColor=%231e1e2e" alt="Adobe Illustrator"></a>-->
+<!--<a href="https://en.m.wikipedia.org/wiki/Adobe_Illustrator"><img src="https://img.shields.io/badge/Adobe_Illustrator-%23fab387?style=for-the-badge&logoColor=%231e1e2e" alt="Adobe Illustrator"></a> use inkscape pls :3-->
 <!--<a href="https://www.getpaint.net/"><img src="./11067286.png" alt="paint.net" width="32" align="right"></a>-->
 
 <a href=https://inkscape.org/><img src="https://img.shields.io/badge/inkscape-%231e1e2e?style=for-the-badge&logo=Inkscape&logoColor=%231e1e2e&labelColor=%23cdd6f4" alt="Inkscape"><a>
